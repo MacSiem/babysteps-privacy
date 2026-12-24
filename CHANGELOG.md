@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 — BabySteps 2.2.6 (draft, not published)
+
+- All languages: document date 24 December 2026; family consent paragraph moved to section 11 (with the Article 9(2)(a) note in the translations); 365-day inactivity deletion of family pairing and encrypted sync data (section 12); older-client member names described in section 10; Android 7 Apple sign-in limitation (section 4, draft pending BABY-Q4).
+
 ## 2026-11-14 — translations (BabySteps 2.1.0, document version unchanged)
 
 - Full translations of the privacy policy, terms and data-deletion page into de, es, fr, ja, ko, pt (Brazilian), uk and zh (Simplified): `/<lang>/`, `/<lang>/terms/`, `/<lang>/delete-data/` (the former redirect pages `/de/` ... `/zh/` become full policy pages). Document version stays 14 November 2026 (BabySteps 2.1.0).

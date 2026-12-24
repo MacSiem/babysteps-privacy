@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 — BabySteps 2.2.6: Android 7 (draft, not published)
+
+- All languages (BABY-Q11): Android 7 and 7.1 also receive 2.2.6, without a new Apple sign-in for iCloud backup; Google Drive backup stays (policy section 4). Without a working Apple session, in-app data or account deletion on Android 7 does not remove the iCloud backup (policy section 14 and data-deletion pages). Document date unchanged.
+
 ## 2026-12-24 — BabySteps 2.2.6 (draft, not published)
 
 - All languages: document date 24 December 2026; family consent paragraph moved to section 11 (with the Article 9(2)(a) note in the translations); 365-day inactivity deletion of family pairing and encrypted sync data (section 12); older-client member names described in section 10; Android 7 note (section 4).

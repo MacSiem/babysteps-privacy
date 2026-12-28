@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-28 — BabySteps 2.2.7 (draft, not published; owner approval of the wording needed)
+
+- All languages, policy and terms: document date 28 December 2026; policy scope is BabySteps 2.2.7 and earlier versions still in use.
+- Policy: export formats (incl. CSV table and paediatrician report) and copies of photos and videos saved to the phone gallery (section 3); older Family data that the server operator can technically read (section 4, referenced from section 13).
+- Terms: CSV table, paediatrician report and gallery copies (section 7); annual subscription and one-time lifetime purchase (section 8).
+- Before publication: recheck against the released candidate; the data-deletion page is unchanged.
+
 ## 2026-12-24 — BabySteps 2.2.6: Android 7 (draft, not published)
 
 - All languages (BABY-Q11): Android 7 and 7.1 also receive 2.2.6, without a new Apple sign-in for iCloud backup; Google Drive backup stays (policy section 4). Without a working Apple session, in-app data or account deletion on Android 7 does not remove the iCloud backup (policy section 14 and data-deletion pages). Document date unchanged.

@@ -68,8 +68,8 @@
 
     <section id="pt" lang="pt-BR">
 <h1>Política de Privacidade - BabySteps</h1>
-<p class="note">Versão do documento: 24 de dezembro de 2026 (BabySteps 2.2.6).</p>
-<p>Este documento se aplica ao BabySteps no iOS 2.2.6 e no Android: atualmente 2.2.5 e, depois, 2.2.6. Quando o comportamento difere, nós o descrevemos separadamente.</p>
+<p class="note">Versão do documento: 28 de dezembro de 2026 (BabySteps 2.2.7).</p>
+<p>Este documento se aplica ao BabySteps 2.2.7 no iOS e no Android e às versões anteriores que ainda estão em uso. Quando o comportamento difere, nós o descrevemos separadamente. O que descrevemos para a versão 2.2.6 vale também para a 2.2.7.</p>
 <p class="note" data-translation-note>Esta tradução é fornecida por conveniência. Em caso de divergência, prevalece a <a href="../#pl">versão em polonês</a>.</p>
 
         <h2>1. Controlador dos dados</h2>
@@ -88,6 +88,7 @@
 </ul>
 <p>O banco de dados local principal usa MMKV criptografado. A chave de criptografia é armazenada no SecureStore / Keychain / Android Keystore do sistema, quando disponível.</p>
 
+<p><strong>Exportação e cópias fora do aplicativo.</strong> Você pode exportar seus registros para um arquivo (JSON, Markdown, álbum em PDF, relatório para o pediatra ou tabela CSV) e salvar cópias das fotos e vídeos armazenados na galeria do telefone. Para isso, o aplicativo pede permissão para adicionar à galeria. O arquivo vai para o aplicativo ou local que você escolher na tela de compartilhamento do sistema. Os arquivos exportados e as cópias na galeria ficam fora do BabySteps: o aplicativo não os protege, a galeria pode enviá-los para a própria nuvem, e excluir dados no BabySteps não os exclui.</p>
 <h2>4. Conta, sincronização familiar e backup</h2>
 <p>O BabySteps oferece backups opcionais no Google Drive e no Apple CloudKit e a restauração de backups mais antigos compatíveis, criptografados com uma frase de recuperação. Ativar cada backup na nuvem exige uma escolha separada e acesso à conta correta do provedor. Novos backups de conta não são gravados em nosso backend, nem por versões antigas do app. Se um backup de conta antigo na Cloudflare ainda estiver disponível, ele só pode ser lido quando você inicia explicitamente a recuperação com a frase salva anteriormente, até ser excluído. A disponibilidade de backups antigos não é permanente.</p>
 <p>O BabySteps pode ser usado inteiramente de forma local, sem login. O login (com Apple ou Google) é opcional e não é necessário para o diário, as fotos, a exportação, o backup no iCloud ou no Google Drive, a família, o Premium ou a exclusão de dados; em Configurações você sempre pode escolher “Agora não”. O login permite vincular uma identidade Apple e uma identidade Google ao mesmo perfil do BabySteps. Os recursos de família, sincronização e backup também são opcionais. Quando um dos pais ativa o login ou esses recursos, o app pode usar o Apple Sign-In ou o Google Sign-In e um backend Cloudflare Worker.</p>
@@ -113,6 +114,7 @@
 </p>
 
 <p>Nos metadados Family, a versão atual envia o nome neutro “Parent”, mas versões antigas ainda podem enviar o nome de um membro. Nomes antigos podem ter sido armazenados e continuar acessíveis no servidor. Após a implantação do serviço atualizado, o nome será substituído ao salvar e ocultado nas respostas, também para clientes antigos. Isso não significa que os nomes históricos tenham sido excluídos.</p>
+<p><strong>Famílias conectadas em versões anteriores.</strong> A criptografia descrita acima não cobre todo o histórico das famílias que se conectaram em versões anteriores. O operador do nosso servidor pode tecnicamente ler alguns registros antigos, nomes de membros da família guardados em cópias do estado familiar e identificadores de registros excluídos. Enquanto alguém da família usar a versão 2.2.6 ou anterior, o aparelho dessa pessoa pode voltar a enviar sem criptografia informações sobre exclusões. Atualizar o aplicativo não protege esses dados antigos.</p>
 <h2>5. Notificações e informações de versão</h2>
 <p>As verificações de atualizações disponíveis e as recomendações de atualização funcionam independentemente das estatísticas e não exigem um identificador de instalação estatístico. No BabySteps 2.0.12 e posteriores, a opção separada “Estatísticas de atualização” em Configurações vem desativada por padrão. Somente depois que você a ativar, o app poderá ler ou criar um identificador de instalação pseudonimizado para estatísticas e enviá-lo, com a plataforma, a versão do app, o número da compilação e o canal de lançamento, ao serviço da Cloudflare para medir a adoção das atualizações. O consentimento para notificações push, publicidade ou ATT não ativa essas estatísticas. Desativar a opção interrompe novos envios e inicia a exclusão do registro estatístico. Se o dispositivo estiver off-line ou não receber confirmação, a solicitação permanece pendente e é repetida; um novo consentimento não reinicia os envios até que essa exclusão seja confirmada. Desativar as estatísticas não desativa as notificações push nem apaga o identificador de instalação compartilhado, que ainda pode ser usado por essas funções. As estatísticas não contêm conteúdo do diário nem um token push.</p>
 <p>Para limitar o abuso do serviço de estatísticas, o backend processa o endereço IP da conexão e deriva dele um HMAC com chave para uma janela de tempo curta. O registro de limitação de taxa contém esse código pseudonimizado, uma contagem de solicitações e um horário de expiração, em vez do endereço IP em texto simples. Essa proteção é separada das estatísticas de adoção e não torna a conexão totalmente anônima.</p>
@@ -170,7 +172,7 @@
 
 
 <h2>13. Transferências internacionais</h2>
-<p>Os provedores listados na seção 10 (Apple, Google, Unity Ads, Sentry, Expo, Cloudflare) podem tratar dados técnicos fora do Espaço Econômico Europeu. Essas transferências se baseiam nas salvaguardas exigidas pelo GDPR, como as Cláusulas Contratuais Padrão da Comissão Europeia ou uma decisão de adequação (incluindo o Quadro de Privacidade de Dados UE-EUA, quando aplicável). O conteúdo familiar destinado à sincronização ou ao backup é projetado para ser criptografado antes do envio.</p>
+<p>Os provedores listados na seção 10 (Apple, Google, Unity Ads, Sentry, Expo, Cloudflare) podem tratar dados técnicos fora do Espaço Econômico Europeu. Essas transferências se baseiam nas salvaguardas exigidas pelo GDPR, como as Cláusulas Contratuais Padrão da Comissão Europeia ou uma decisão de adequação (incluindo o Quadro de Privacidade de Dados UE-EUA, quando aplicável). O conteúdo familiar destinado à sincronização ou ao backup é projetado para ser criptografado antes do envio. São exceção alguns dados de famílias conectadas em versões anteriores (veja a seção 4).</p>
 
 <h2>14. Exclusão e direitos do usuário</h2>
 <h3 id="data-deletion">Como excluir seus dados</h3>
